@@ -1,0 +1,91 @@
+{
+  "info": {
+    "name": "Lab Four API Collection",
+    "description": "API testing collection for lab_four_api Rails API project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Create User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:3004/users",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"user\":{\"name\":\"Alice\",\"email\":\"alice@example.com\"}}"
+            }
+          }
+        },
+        {
+          "name": "Get All Users",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3004/users"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Posts",
+      "item": [
+        {
+          "name": "Create Post",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:3004/posts",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"post\":{\"title\":\"Hello API\",\"content\":\"This is a test post\",\"user_id\":1}}"
+            }
+          }
+        },
+        {
+          "name": "Get All Posts",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3004/posts"
+          }
+        },
+        {
+          "name": "Update Post",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:3004/posts/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"post\":{\"title\":\"Updated Title\"}}"
+            }
+          }
+        },
+        {
+          "name": "Delete Post",
+          "request": {
+            "method": "DELETE",
+            "url": "http://localhost:3004/posts/1"
+          }
+        }
+      ]
+    }
+  ]
+}
